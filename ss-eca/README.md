@@ -1,8 +1,17 @@
-# SailPoint ISC and Salesforce: External Client App (ECA) setup and test
+# SailPoint and Salesforce integration: a simulation with mini_isc.py
 
-This guide installs SailPoint's ECA in a Salesforce Developer Edition org, creates an API Only integration user, and tests the OAuth 2.0 Authorization Code flow with a small Python client.
+This guide simulates how SailPoint Identity Security Cloud (ISC) authorizes with Salesforce through an External Client App (ECA), using OAuth 2.0 Authorization Code. **No ISC tenant was used.**
 
-**Scope:** no SailPoint ISC tenant was used. SailPoint's ECA is installed and configured, but authorization from ISC, aggregation and provisioning are **not tested**. The OAuth test uses a separate local ECA.
+| Component in actual integration | What this guide uses | How it was covered |
+|---|---|---|
+| Salesforce org | Developer Edition org | Real Salesforce |
+| SailPoint External Client App | Installed and configured | Real package, never authorized |
+| SailPoint External Client App, at sign-in | `ECA_Testing` (local app) | Simulated |
+| SailPoint ISC | `mini_isc.py` | Simulated |
+| Integration user | API Only user | Real Salesforce user |
+| Aggregation and provisioning | None | Not covered |
+
+The simulation shows how the integration user, its profile, permission set assignment and the app's policy together decide whether the user can authorize the app. The same steps have **not** been tested from SailPoint ISC in this guide.
 
 Account names, org addresses, keys and emails are blacked out in the screenshots.
 
@@ -12,11 +21,13 @@ Account names, org addresses, keys and emails are blacked out in the screenshots
 2. [Create the Developer Edition org](#1-create-the-developer-edition-org)
 3. [Install SailPoint's ECA](#2-install-sailpoints-eca)
 4. [Configure SailPoint's ECA](#3-configure-sailpoints-eca)
-5. [Create a local test ECA](#4-create-a-local-test-eca)
+5. [Create the simulation ECA](#4-create-a-local-test-eca)
 6. [Create the integration user](#5-create-the-integration-user)
-7. [Test with Python](#6-test-with-python) and [approval scenarios](#approval-scenarios)
-8. [Connect from ISC](#7-connect-from-sailpoint-isc-not-tested)
-9. [Security notes and troubleshooting](#security-notes)
+7. [Run the simulation](#6-run-the-simulation-with-mini_iscpy)
+8. [Approval scenarios](#approval-scenarios)
+9. [Permissions for operations](#permissions-for-operations)
+10. [Connect from ISC](#7-connect-from-sailpoint-isc-not-tested)
+11. [Security notes](#security-notes) and [troubleshooting](#troubleshooting)
 
 ## How it works
 
@@ -25,7 +36,7 @@ Account names, org addresses, keys and emails are blacked out in the screenshots
 | SailPoint External Client App (packaged) | SailPoint ISC | Managed by SailPoint | Set by SailPoint |
 | ECA_Testing (local) | `mini_isc.py` | Yours | `http://localhost:1717/callback` |
 
-The two apps are independent. They can share the same integration user and permission set.
+The two apps are independent: each has its own credentials, callback and policies. Both can use the same integration user and permission set, so `ECA_Testing` can show how profile and permission set selection affects authorization without SailPoint ISC.
 
 ```mermaid
 sequenceDiagram
@@ -207,7 +218,7 @@ Set the password from the email. This message is expected and confirms that the 
 
 ![api only restricted](images/42-api-only-restricted.png)
 
-## 6. Test with Python
+## 6. Run the simulation with mini_isc.py
 
 You need Python 3.8 or later. No extra packages are needed. From the folder containing [`mini_isc.py`](mini_isc.py):
 
@@ -278,6 +289,12 @@ All four runs used `ECA_Testing` with **Admin approved users are pre-authorized*
 ![no permission set assigned](images/47-no-permission-set-assigned.png)
 
 ![scenario 4 result](images/53-scenario4-result.png)
+
+## Permissions for operations
+
+Allowing the connection does not grant permission to manage Salesforce. For each operation required from SailPoint ISC, add the necessary object, field and system permissions to `SailPoint Integration`, or another permission set, and keep it assigned to the integration user. Grant only what each operation needs, and test it in a sandbox.
+
+`SailPoint Integration` was empty in this simulation. The Integration license may restrict some permissions. SailPoint Support has stated that it has not tested API Only System Integrations. New operations or platform changes require retesting.
 
 ## 7. Connect from SailPoint ISC (not tested)
 
