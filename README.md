@@ -45,7 +45,7 @@ sequenceDiagram
 
 Go to [developer.salesforce.com/signup](https://developer.salesforce.com/signup), fill in the form and select **Sign me up**.
 
-![signup blank](images/01-signup-blank.png)
+![signup blank](ss-eca/images/01-signup-blank.png)
 
 ![signup filled](images/02-signup-filled.png)
 
