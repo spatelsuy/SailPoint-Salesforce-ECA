@@ -93,17 +93,16 @@ SailPoint generally recommends a System Administrator profile. Many organization
 
 Go to [developer.salesforce.com/signup](https://developer.salesforce.com/signup), fill in the form and select **Sign me up**.
 
-![signup filled](images/02-signup-filled.png)
-<img src="images/02-signup-filled.png" alt="signup filled" style="width: 50%; height: auto;" />
+<img src="images/02-signup-filled.png" alt="signup filled" style="width: 70%; height: auto;" />
 
+Open the confirmation email **Welcome to Salesforce: Reset your password** you have received as part of the sign up process and set your password.  
+The email should have your sandbox URL and username also.  
 
-Open the confirmation email and set your password.
-
-![set password](images/04-set-password.png)
+<img src="images/04-set-password.png" alt="set password" style="width: 70%; height: auto;" />
 
 Sign in as the admin and complete identity verification. You land on the Developer Edition home page.
 
-![developer home](images/07-developer-home.png)
+<img src="images/07-developer-home.png" alt="developer home" style="width: 70%; height: auto;" />
 
 ## 2. Install SailPoint's ECA
 
