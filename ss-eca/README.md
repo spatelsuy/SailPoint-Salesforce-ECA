@@ -94,6 +94,8 @@ SailPoint generally recommends a System Administrator profile. Many organization
 Go to [developer.salesforce.com/signup](https://developer.salesforce.com/signup), fill in the form and select **Sign me up**.
 
 ![signup filled](images/02-signup-filled.png)
+<img src="images/02-signup-filled.png" alt="signup filled" style="width: 50%; height: auto;" />
+
 
 Open the confirmation email and set your password.
 
