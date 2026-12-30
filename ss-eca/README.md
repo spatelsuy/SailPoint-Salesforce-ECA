@@ -105,29 +105,29 @@ D. Sign in (using the sandbox URL) as  admin and complete identity verification.
 
 Open the **App Launcher**, choose **View All**, then **Visit AppExchange** (now AgentExchange).
 
-![app launcher](images/08-app-launcher.png)
+<img src="images/08-app-launcher.png" alt="app launcher" style="width: 70%; height: auto;" />
 
 Search for **SailPoint**, open **SailPoint Identity Security for Salesforce** and select **Get It Now**.
 
-![search results](images/13-search-results.png)
+<img src="images/13-search-results.png" alt="search results" style="width: 70%; height: auto;" />
 
-![listing](images/14-listing.png)
+<img src="images/14-listing.png" alt="listing" style="width: 70%; height: auto;" />
 
-Follow the on-screen prompts to complete the login: choose **Salesforce** under Trailblazer.me, sign in with your org's **admin** account, and select **Allow**.
+Follow the on-screen prompts to complete the login: choose **Salesforce** under Trailblazer.me, sign in with your **admin** account, and select **Allow**.
 
 Choose your org, accept the terms, select **Confirm and Install**, and log in again if asked.
 
-![choose org](images/20-choose-org.png)
+<img src="images/20-choose-org.png" alt="choose org" style="width: 70%; height: auto;" />
 
-![confirm install](images/21-confirm-install.png)
+<img src="images/21-confirm-install.png" alt="confirm install" style="width: 70%; height: auto;" />
 
-Choose **Install for Specific Profiles**. On the profile list that follows, find **Salesforce API Only System Integrations**, change its access from **No Access** to **Full Access**, and leave the other profiles as they are. Then continue the installation. *(No screenshot for this step.)*
+Choose **Install for Specific Profiles**. On the profile list find **Salesforce API Only System Integrations** and change its access from **No Access** to **Full Access**, and leave the other profiles as they are. Then continue the installation.
 
-**Full Access** here applies to the contents of SailPoint's package. It does not make the user an administrator, and it is separate from the app's OAuth policy in the next section.
+Note: **Full Access** here applies to the contents of SailPoint's package. It does not make the user an administrator, and it is separate from the app's OAuth policy in the next section.
 
-![install access](images/23-install-access.png)
+<img src="images/23-install-access.png" alt="install access" style="width: 70%; height: auto;" />
 
-![install complete](images/24-install-complete.png)
+<img src="images/24-install-complete.png" alt="install complete" style="width: 70%; height: auto;" />
 
 Confirm the package under **Setup** (gear icon) **> Installed Packages**. Version 1.0.1 was installed here.
 
