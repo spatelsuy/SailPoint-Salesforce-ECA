@@ -129,25 +129,26 @@ Note: **Full Access** here applies to the contents of SailPoint's package. It do
 
 <img src="images/24-install-complete.png" alt="install complete" style="width: 70%; height: auto;" />
 
-Confirm the package under **Setup** (gear icon) **> Installed Packages**. Version 1.0.1 was installed here.
+Confirm the package is installed successfully: under **Setup > Installed Packages**. Version 1.0.1 is installed here.
 
-![installed packages](images/25-installed-packages.png)
+<img src="images/25-installed-packages.png" alt="installed packages" style="width: 70%; height: auto;" />
 
 ## 3. Configure SailPoint's ECA
 
 Go to **Setup > Apps > External Client Apps > External Client App Manager** and open **SailPoint External Client App**. It started as **All users can self-authorize**.
 
-![app manager](images/27-app-manager.png)
+<img src="images/27-app-manager.png" alt="app manager" style="width: 70%; height: auto;" />
 
-![sailpoint app](images/28-sailpoint-app.png)
+<img src="images/28-sailpoint-app.png" alt="sailpoint app" style="width: 70%; height: auto;" />
 
-Select **Edit**. Under **OAuth Policies**, set **Permitted Users** to **Admin approved users are pre-authorized**. Under **App Policies**, select the profile **Salesforce API Only System Integrations**, then save.
-
+Select **Edit**. Under **OAuth Policies**, set **Permitted Users** to **Admin approved users are pre-authorized**.  
 > **Why pre-authorized:** the admin approves users in advance, so the **Allow Access?** consent page is skipped. During authorization the user only enters their credentials and completes identity verification (MFA) if asked. It also limits the app to the approved users.
 
-![permitted users](images/29-permitted-users.png)
+Under **App Policies**, select the profile **Salesforce API Only System Integrations**, then save.
 
-![app policies before](images/30-app-policies-before.png)
+<img src="images/29-permitted-users.png" alt="permitted users" style="width: 70%; height: auto;" />
+
+<img src="images/30-app-policies-before.png" alt="app policies before" style="width: 70%; height: auto;" />
 
 ### Permission set
 
