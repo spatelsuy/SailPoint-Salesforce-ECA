@@ -193,10 +193,7 @@ Go to **Setup > Users > New User**. Use a username different from your admin's.
 
 Salesforce lists this profile as deprecated in favor of **Minimum Access - API Only Integrations**, which was not tested here.
 
-After saving, open the user and:
-
-- add the permission set license **Salesforce API Integration**;
-- assign the permission set **SailPoint Integration**.
+After saving, open the user and assign the permission set **SailPoint Integration** under **Permission Set Assignments**.
 
 The user list should show your admin as **System Administrator** and the new user with the API Only profile:
 
@@ -206,18 +203,9 @@ Set the password from the email. This message is expected and confirms that the 
 
 ![api only restricted](images/42-api-only-restricted.png)
 
-### Details for the SailPoint ISC admin
-
-| Detail | Use in ISC |
-|---|---|
-| My Domain, without `https://` | Value of `host_name` |
-| Integration username | Account to sign in with after selecting **Authorize** |
-
-Do not send the password or MFA codes by email or chat. Use your organization's password vault, or have the account's custodian sign in during authorization.
-
 ### Test ECA
 
-You cannot use SailPoint's app from your own script: its callback and credentials belong to SailPoint. In **External Client App Manager**, select **New External Client App**. Name it `ECA_Testing`, with Distribution State **Local**.
+SailPoint's ECA setup in Salesforce can be tested only from SailPoint ISC. To test the ECA concept that SailPoint uses, let's create our own ECA named `ECA_Testing`, with Distribution State **Local**. In **External Client App Manager**, select **New External Client App**.
 
 ![new local app](images/37-new-local-app.png)
 
@@ -345,6 +333,17 @@ Allowing the connection does not grant permission to manage Salesforce. For each
 `SailPoint Integration` was empty in this simulation. The Integration license may restrict some permissions. New operations or platform changes require retesting.
 
 ## 6. Connect from SailPoint ISC (not tested)
+
+After creating the integration user in Salesforce, give the ISC admin these details:
+
+| Detail | Use in ISC |
+|---|---|
+| My Domain, without `https://` | Value of `host_name` |
+| Integration username | Account to sign in with after selecting **Authorize** |
+
+Do not send the password or MFA codes by email or chat. Use your organization's password vault, or have the account's custodian sign in during authorization.
+
+Then, in ISC:
 
 1. In the Salesforce source, turn on **Enable External Client App (ECA)**.
 2. Under Client configuration, add the key `host_name` with your My Domain, without `https://`.
