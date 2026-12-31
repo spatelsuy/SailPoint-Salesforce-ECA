@@ -219,7 +219,7 @@ Select **Enable OAuth** and set:
 | Flow Enablement boxes | All unchecked |
 | PKCE | Required |
 
-<img src="images/38-enable-oauth.png" alt="enable oauth" style="width: 70%; height: auto;" />
+<img src="images/38-enable-oauth.png-1.png" alt="enable oauth" style="width: 70%; height: auto;" />
 
 <img src="images/39-callback-scopes.png" alt="callback scopes" style="width: 70%; height: auto;" />
 
