@@ -164,13 +164,13 @@ Go to **Setup > Permission Sets > New**. Name it `SailPoint Integration`, leave 
 
 The empty permission set grants no data access. For real ISC operations, add the permissions SailPoint requires: see [SailPoint's required permissions](https://documentation.sailpoint.com/connectors/salesforce/va/help/required_permissions.html) (check that the page matches your connector type). Object permissions are under **Object Settings**. None were added for this connection test.
 
-![object settings](images/34-object-settings.png)
+<img src="images/34-object-settings.png" alt="object settings" style="width: 70%; height: auto;" />
 
 Add `SailPoint Integration` to the app's **Selected Permission Sets** and save.
 
-![app policies selected](images/35-app-policies-selected.png)
+<img src="images/35-app-policies-selected.png" alt="app policies selected" style="width: 70%; height: auto;" />
 
-![app manager preauthorized](images/36-app-manager-preauthorized.png)
+<img src="images/36-app-manager-preauthorized.png" alt="app manager preauthorized" style="width: 70%; height: auto;" />
 
 Basic setup selects both the profile and the permission set. What each one does is tested in [testing scenarios](#testing-scenarios-who-can-access-the-app).
 
@@ -190,7 +190,7 @@ Go to **Setup > Users > New User**. Use a username different from your admin's.
 | Profile | Salesforce API Only System Integrations |
 | Active | Checked |
 
-![new user](images/41-new-user.png)
+<img src="images/41-new-user.png" alt="new user" style="width: 70%; height: auto;" />
 
 Salesforce lists this profile as deprecated in favor of **Minimum Access - API Only Integrations**, which was not tested here.
 
@@ -198,17 +198,17 @@ After saving, open the user and assign the permission set **SailPoint Integratio
 
 The user list should show your admin as **System Administrator** and the new user with the API Only profile:
 
-![user list](images/46-user-list.png)
+<img src="images/46-user-list.png" alt="user list" style="width: 70%; height: auto;" />
 
 Set the password from the email. This message is expected and confirms that the user cannot use the Salesforce UI:
 
-![api only restricted](images/42-api-only-restricted.png)
+<img src="images/42-api-only-restricted.png" alt="api only restricted" style="width: 70%; height: auto;" />
 
 ### Test ECA
 
 SailPoint's ECA setup in Salesforce can be tested only from SailPoint ISC. To test the ECA concept that SailPoint uses, let's create our own ECA named `ECA_Testing`, with Distribution State **Local**. In **External Client App Manager**, select **New External Client App**.
 
-![new local app](images/37-new-local-app.png)
+<img src="images/37-new-local-app.png" alt="new local app" style="width: 70%; height: auto;" />
 
 Select **Enable OAuth** and set:
 
