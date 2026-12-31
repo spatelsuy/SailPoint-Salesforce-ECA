@@ -219,15 +219,15 @@ Select **Enable OAuth** and set:
 | Flow Enablement boxes | All unchecked |
 | PKCE | Required |
 
-![enable oauth](images/38-enable-oauth.png)
+<img src="images/38-enable-oauth.png" alt="enable oauth" style="width: 70%; height: auto;" />
 
-![callback scopes](images/39-callback-scopes.png)
+<img src="images/39-callback-scopes.png" alt="callback scopes" style="width: 70%; height: auto;" />
 
-![saved oauth](images/40-saved-oauth.png)
+<img src="images/40-saved-oauth.png" alt="saved oauth" style="width: 70%; height: auto;" />
 
 Set its policies the same way: **Admin approved users are pre-authorized**, with `SailPoint Integration` selected.
 
-![test app policies](images/45-test-app-policies.png)
+<img src="images/45-test-app-policies.png" alt="test app policies" style="width: 70%; height: auto;" />
 
 Copy the **Consumer Key** (and secret, if required) from **Settings > OAuth Settings > Consumer Key and Secret**. Never commit them.
 
@@ -250,11 +250,11 @@ Open the printed link in a **private window** and sign in as the **integration u
 
 If Salesforce shows **Allow Access?**, the app is letting the user self-authorize. With pre-authorization in effect, you normally go straight to the "Done" page. The screen below lists what the app requests.
 
-![consent screen](images/43-consent-screen.png)
+<img src="images/43-consent-screen.png" alt="consent screen" style="width: 70%; height: auto;" />
 
 ### Result
 
-![script success](images/44-script-success.png)
+<img src="images/44-script-success.png" alt="script success" style="width: 70%; height: auto;" />
 
 | Check | Result |
 |---|---|
@@ -270,7 +270,7 @@ If Salesforce shows **Allow Access?**, the app is letting the user self-authoriz
 
 The integration user's browser sign-in appears as **Remote Access Client**. The script's token requests appear as **Remote Access 2.0**, browser `Python`, application `ECA_Testing`. Usernames, IP address and org URL are blacked out; the other rows include admin and normal sign-ins.
 
-![login history](images/48-login-history.png)
+<img src="images/48-login-history.png" alt="login history" style="width: 70%; height: auto;" />
 
 ## Testing scenarios: who can access the app
 
@@ -293,19 +293,19 @@ This is the setup as first run in [section 5](#5-run-the-simulation-with-mini_is
 
 Assign `SailPoint Integration` to the user.
 
-![permission set assigned](images/49-permission-set-assigned.png)
+<img src="images/49-permission-set-assigned.png" alt="permission set assigned" style="width: 70%; height: auto;" />
 
-![test 2 policy](images/50-scenario2-policy.png)
+<img src="images/50-scenario2-policy.png" alt="test 2 policy" style="width: 70%; height: auto;" />
 
 Result: **allowed**.
 
-![test 2 result](images/51-scenario2-result.png)
+<img src="images/51-scenario2-result.png" alt="test 2 result" style="width: 70%; height: auto;" />
 
 ### Test 3: permission set only
 
 Remove the profile from **Selected Profiles** on the app.
 
-![test 3 policy](images/52-scenario3-policy.png)
+<img src="images/52-scenario3-policy.png" alt="test 3 policy" style="width: 70%; height: auto;" />
 
 Result: **allowed**, so the permission set alone is enough.
 
@@ -313,11 +313,11 @@ Result: **allowed**, so the permission set alone is enough.
 
 Keep the app as in test 3 and remove the permission set assignment from the user.
 
-![no permission set assigned](images/47-no-permission-set-assigned.png)
+<img src="images/47-no-permission-set-assigned.png" alt="no permission set assigned" style="width: 70%; height: auto;" />
 
 Result: **refused**, "user is not admin approved".
 
-![test 4 result](images/53-scenario4-result.png)
+<img src="images/53-scenario4-result.png" alt="test 4 result" style="width: 70%; height: auto;" />
 
 ### What we learned
 
