@@ -150,17 +150,19 @@ Under **App Policies**, select the profile **Salesforce API Only System Integrat
 
 <img src="images/30-app-policies-before.png" alt="app policies before" style="width: 70%; height: auto;" />
 
+Let create a permission set and set-up the permission. 
+
 ### Permission set
 
 Go to **Setup > Permission Sets > New**. Name it `SailPoint Integration`, leave License as **--None--** and save.
 
-![permission sets](images/31-permission-sets.png)
+<img src="images/31-permission-sets.png" alt="permission sets" style="width: 70%; height: auto;" />
 
-![new permission set](images/32-new-permission-set.png)
+<img src="images/32-new-permission-set.png" alt="new permission set" style="width: 70%; height: auto;" />
 
-![permission set](images/33-permission-set.png)
+<img src="images/33-permission-set.png" alt="permission set" style="width: 70%; height: auto;" />
 
-An empty permission set grants no data access. For real ISC operations, add the permissions SailPoint requires: see [SailPoint's required permissions](https://documentation.sailpoint.com/connectors/salesforce/va/help/required_permissions.html) (check that the page matches your connector type). Object permissions are under **Object Settings**. None were added for this connection test.
+The empty permission set grants no data access. For real ISC operations, add the permissions SailPoint requires: see [SailPoint's required permissions](https://documentation.sailpoint.com/connectors/salesforce/va/help/required_permissions.html) (check that the page matches your connector type). Object permissions are under **Object Settings**. None were added for this connection test.
 
 ![object settings](images/34-object-settings.png)
 
