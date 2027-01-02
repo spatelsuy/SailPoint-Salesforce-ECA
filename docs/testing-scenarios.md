@@ -212,3 +212,15 @@ Authorization failed: user is not admin approved to access this app
 
 These tests validate **who can authorize the app** under each policy combination. They do not validate the **data access or ISC operations** available once a user is authorized. Data access and ISC operations depend on the permissions in the user's profile and assigned permission sets (not inventoried in this document) and are limited by the app's OAuth scopes. The recommendations above are based on the tested authorization behavior. Before production, review those permissions and confirm that the required ISC operations work under the chosen policy.
 
+
+---
+
+## Part IV: Additional Controls (Recommended)
+
+Add these controls to limit **where** and **for how long** the token can be used:
+
+1. **IP Restrictions:** Limit logins to SailPoint's known IP ranges (the app's *IP Relaxation* policy and the profile's *Login IP Ranges*). A stolen token or credential then fails from any other network. Keep the allowlist current, because a wrong one breaks the integration.
+2. **Refresh Token Policy:** Set an appropriate refresh token expiry in the app's OAuth policies. Confirm the chosen policy works with ISC, because an expiring token may require re-authorization.
+
+> **Note:** These controls were not tested in this project. Validate them in a non-production org before relying on them.
+
